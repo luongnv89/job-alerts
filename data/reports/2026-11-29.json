@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "requestedCount": 3,
+  "summary": "No role cleared every hard gate on November 29. The only new senior engineering match in the official-board sweep was Doctolib's Senior/Staff Data Engineer, posted November 28. It is a Paris hybrid role with an explicit office rule, but it publishes no pay, and its AI work, agents that write data models, sits inside a mainly data-platform job. Previously reported roles, including Inato's Senior AI Engineer (qualified on November 27) and Qonto's Senior AI Engineer near-miss, are unchanged and stay in the archive rather than being repeated as today's picks.",
+  "coverage": "Automated official-ATS sweep on November 29: 129 of 276 attempted Ashby, Lever and Greenhouse board aliases returned data, the same reach as November 28; many failed aliases are likely wrong board names, not evidence of no vacancies. Additional passes over other board names and over Ashby roles published since November 27 were diffed against the November 28 sweep; the only addition was Doctolib's data engineering role. Two web searches for Paris and France-remote senior AI roles found only aggregator or recruiter copies. Roles there with a named employer were already known or showed pay below the rule; one recruiter post did not name the employer, so no official listing could be checked. Coverage is bounded, not exhaustive.",
+  "criteria": [
+    "Paris hybrid with explicit attendance, or fully remote explicitly allowing France-based applicants.",
+    "Senior/staff hands-on AI-central engineering; an AI employer, coding assistant use or AI product UI alone does not establish the required assignment.",
+    "Employer-published annual gross cash-base lower bound strictly above €100,000, or at least €80,000 with explicit equity. Use the lower bound; equity is not cash; packages, OTE, unlabelled pay ranges and estimates do not pass.",
+    "No unchanged prior selections. Requisition identity takes precedence over refreshed titles, URLs or timestamps; historical qualification is not current-live verification."
+  ],
+  "uncertainty": [
+    "Sources checked November 29, 2026. Posting dates come from employer ATS metadata.",
+    "Doctolib's missing salary means pay is unknown, not that it fails the threshold.",
+    "Aggregator and recruiter results are discovery leads only and were not treated as verified listings.",
+    "Unchanged roles from earlier reports were not re-verified as live today; their archived entries record the dates they were checked.",
+    "Deduplication covered the accessible October 10 to November 28 reports and the supplied October 3/5 Escape history."
+  ],
+  "decision": "No approval needed for this authorized daily website update. Zero roles qualified today, so no new pick is published; earlier picks remain in the archive with their original check dates. No applications or outreach were made.",
+  "jobs": [
+    {
+      "id": "doctolib-6b1f13a0",
+      "company": "Doctolib",
+      "title": "Senior/Staff Data Engineer (x/f/m)",
+      "status": "near-miss",
+      "listingUrl": "https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79",
+      "applyUrl": "https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79/application",
+      "checked": "2026-11-29",
+      "posted": "2026-11-28",
+      "location": "hybrid",
+      "locationQuote": "Official listing: location “Paris”, location type “Hybrid”; benefits state “Hybrid work setup (up to 2 remote days per week)”.[1]",
+      "salary": {
+        "lower": null,
+        "upper": null,
+        "currency": null,
+        "annualBase": null,
+        "equity": null,
+        "quote": "No salary or equity is published on the listing or in the official Ashby job data. Pay is unknown, not below the threshold.[1]"
+      },
+      "reasons": [
+        "Pay gate unverified: no employer-published salary or role-specific equity.[1]",
+        "AI centrality is borderline: the role designs an “AI-native data development lifecycle” in which agents write dbt models and tests, and later maintenance agents. Most listed duties are data-platform work on BigQuery, dbt and Dagster, and the requirements centre on production data systems rather than building or evaluating AI systems.[1]",
+        "Location passes: Paris hybrid with an explicit limit of up to 2 remote days per week. Seniority passes: senior or staff, typically 5+ years.[1]",
+        "New requisition first published November 28, 2026; the listing and application form loaded on the check date.[1][2]"
+      ],
+      "gates": {
+        "open": "pass",
+        "location": "pass",
+        "ai": "unknown",
+        "pay": "unknown",
+        "product": "pass"
+      },
+      "product": "Employer-stated: Doctolib provides software and AI assistants for health professionals and a health companion app for patients. It says 570,000 health professionals use its technologies and 90 million people use the companion. This role sits in the Analytics Platform team and builds the internal data platform: datamarts, certified company KPIs, a semantic layer, data contracts and CI checks, with coding agents generating dbt models under engineer-defined conventions.[1][3]",
+      "financials": "Employer-stated on its website: about 3,000 employees across 30+ cities. Funding, revenue and profitability were not checked in this run because the role did not pass the pay gate.[3]",
+      "evidence": [
+        {
+          "label": "[1] Official Doctolib listing (Ashby)",
+          "url": "https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79",
+          "quote": "Design our AI-native data development lifecycle. Agents turn a feature team’s or analyst’s need into dbt models, tests and documentation, then open a pull request.",
+          "checked": "2026-11-29"
+        },
+        {
+          "label": "[2] Official Doctolib application form",
+          "url": "https://jobs.ashbyhq.com/doctolib/6b1f13a0-aae1-4b2c-84d6-f0f5175b0d79/application",
+          "quote": "Application form with name, email and résumé fields loaded on the check date.",
+          "checked": "2026-11-29"
+        },
+        {
+          "label": "[3] Doctolib company site",
+          "url": "https://about.doctolib.com/",
+          "quote": "Our unique suite of technologies and AI assistants are designed to reduce administrative and clinical documentation time",
+          "checked": "2026-11-29"
+        }
+      ]
+    }
+  ]
+}
