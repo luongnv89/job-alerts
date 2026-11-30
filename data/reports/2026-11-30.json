@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "requestedCount": 3,
+  "summary": "No role cleared every hard gate on November 30, and no new senior AI engineering requisition appeared in the official-board sweep since November 29. The newest roles found by web search were already in earlier reports or carried published pay below the rule. Previously reported roles, including Inato's Senior AI Engineer (qualified on November 27) and the Doctolib and Qonto near-misses, stay in the archive rather than being repeated as today's picks.",
+  "coverage": "Automated official-ATS sweep on November 30: 129 of 276 attempted Ashby, Lever and Greenhouse board aliases returned data, the same reach as November 29; many failed aliases are likely wrong board names, not evidence of no vacancies. All sweep passes, including Ashby roles published since November 28, were diffed against the November 29 sweep and showed no added or removed matching roles. Two web searches for Paris hybrid and France-remote senior AI and LLM roles returned only roles already covered in earlier reports, roles with published pay below the rule, consultancy or freelance missions, or recruiter posts that do not name the employer. Coverage is bounded, not exhaustive.",
+  "criteria": [
+    "Paris hybrid with explicit attendance, or fully remote explicitly allowing France-based applicants.",
+    "Senior/staff hands-on AI-central engineering; an AI employer, coding assistant use or AI product UI alone does not establish the required assignment.",
+    "Employer-published annual gross cash-base lower bound strictly above €100,000, or at least €80,000 with explicit equity. Use the lower bound; equity is not cash; packages, OTE, unlabelled pay ranges and estimates do not pass.",
+    "No unchanged prior selections. Requisition identity takes precedence over refreshed titles, URLs or timestamps; historical qualification is not current-live verification."
+  ],
+  "uncertainty": [
+    "Sources checked November 30, 2026. No new requisition was found, so no listing is cited as today's evidence.",
+    "Aggregator and recruiter results are discovery leads only and were not treated as verified listings.",
+    "Unchanged roles from earlier reports were not re-verified as live today; their archived entries record the dates they were checked.",
+    "Deduplication covered the accessible October 10 to November 29 reports and the supplied October 3/5 Escape history."
+  ],
+  "decision": "No approval needed for this authorized daily website update. Zero roles qualified today, so no new pick is published; earlier picks remain in the archive with their original check dates. No applications or outreach were made.",
+  "jobs": []
+}
