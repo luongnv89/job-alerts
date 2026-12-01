@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "requestedCount": 3,
+  "summary": "No role cleared every hard gate on December 1. The official-board sweep surfaced no new senior AI engineering requisition with published pay: the newly matched Paris roles at Parallel (Senior Software Engineer, AI Systems) and Mistral (Model Behavior Architect, Safety) publish no salary figure, and the other new Parallel posting is an early-career role. Web searches found Doctolib's Staff Machine Learning Engineer - Retrieval, which also publishes no pay, and a recruiter-posted AI Engineer role at Allia with a fixed base of €75,000 to €100,000 plus BSPCE, below the €80,000 floor that applies with equity. Earlier picks and near-misses stay in the archive rather than being repeated as today's picks.",
+  "coverage": "Automated official-ATS sweep on December 1: 128 of 276 attempted Ashby, Lever and Greenhouse board aliases returned data, one fewer than November 30; many failed aliases are likely wrong board names, not evidence of no vacancies. The sweep was diffed against November 30: four matching roles were added (two at Parallel, one at Mistral and one US-only product role at Temporal), and the removed roles were mostly non-engineering or non-France deployment roles. Ashby roles published since November 29 were also reviewed. Three web searches for Paris hybrid and France-remote senior and staff AI, LLM and machine learning roles returned roles already covered in earlier reports, roles with no published pay or pay below the rule, consultancy positions, and recruiter posts that do not name the employer. Coverage is bounded, not exhaustive.",
+  "criteria": [
+    "Paris hybrid with explicit attendance, or fully remote explicitly allowing France-based applicants.",
+    "Senior/staff hands-on AI-central engineering; an AI employer, coding assistant use or AI product UI alone does not establish the required assignment.",
+    "Employer-published annual gross cash-base lower bound strictly above €100,000, or at least €80,000 with explicit equity. Use the lower bound; equity is not cash; packages, OTE, unlabelled pay ranges and estimates do not pass.",
+    "No unchanged prior selections. Requisition identity takes precedence over refreshed titles, URLs or timestamps; historical qualification is not current-live verification."
+  ],
+  "uncertainty": [
+    "Sources checked December 1, 2026. No role qualified, so no listing is cited as today's qualifying evidence. Roles without published pay are unverified on pay, not shown to pay below the threshold.",
+    "Aggregator and recruiter results are discovery leads only and were not treated as verified listings.",
+    "Unchanged roles from earlier reports were not re-verified as live today; their archived entries record the dates they were checked.",
+    "Deduplication covered the accessible October 10 to November 30 reports and the supplied October 3/5 Escape history."
+  ],
+  "decision": "No approval needed for this authorized daily website update. Zero roles qualified today, so no new pick is published; earlier picks remain in the archive with their original check dates. No applications or outreach were made.",
+  "jobs": []
+}
