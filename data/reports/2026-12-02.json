@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "requestedCount": 3,
+  "summary": "No role cleared every hard gate on December 2. The official-board sweep surfaced two new Mistral AI postings in Paris, Senior Applied AI Engineer and Applied AI Engineer, both published December 1; neither lists a salary or an office-attendance policy, and the non-senior one asks for two or more years of experience. Joko's new Security Engineer role lists €75,000 to €110,000 with equity, below the €80,000 floor that applies with equity, and covers product security rather than AI systems. Web searches found Converteo's Senior AI Engineer and Theodo's Principal AI Engineer, whose official pages give no salary figure (Theodo's role is an engineering-manager position), and SCOR's Principal AI Engineer, which an aggregator reports as removed and whose official listing shows no pay. Earlier picks and near-misses stay in the archive rather than being repeated as today's picks.",
+  "coverage": "Automated official-ATS sweep on December 2: 128 of 276 attempted Ashby, Lever and Greenhouse board aliases returned data, the same as December 1; many failed aliases are likely wrong board names, not evidence of no vacancies. The sweep was diffed against December 1: five matching roles were added (two Mistral AI applied AI roles in Paris, an Alma operations role and two US-only roles), and the removed roles included two earlier Mistral AI forward-deployed listings and an internship. Ashby roles published since November 30 were also reviewed. Five web searches for Paris hybrid and France-remote senior, staff and principal AI, LLM and machine learning roles returned roles already covered in earlier reports, roles with no published pay, pay below the rule, consultancy and recruiter posts that do not name the employer. Coverage is bounded, not exhaustive.",
+  "criteria": [
+    "Paris hybrid with explicit attendance, or fully remote explicitly allowing France-based applicants.",
+    "Senior/staff hands-on AI-central engineering; an AI employer, coding assistant use or AI product UI alone does not establish the required assignment.",
+    "Employer-published annual gross cash-base lower bound strictly above €100,000, or at least €80,000 with explicit equity. Use the lower bound; equity is not cash; packages, OTE, unlabelled pay ranges and estimates do not pass.",
+    "No unchanged prior selections. Requisition identity takes precedence over refreshed titles, URLs or timestamps; historical qualification is not current-live verification."
+  ],
+  "uncertainty": [
+    "Sources checked December 2, 2026. No role qualified, so no listing is cited as today's qualifying evidence. Roles without published pay are unverified on pay, not shown to pay below the threshold.",
+    "Aggregator and recruiter results are discovery leads only and were not treated as verified listings; salary figures shown only by aggregators were not accepted as employer-published pay.",
+    "Unchanged roles from earlier reports were not re-verified as live today; their archived entries record the dates they were checked.",
+    "Deduplication covered the accessible October 10 to December 1 reports and the supplied October 3/5 Escape history."
+  ],
+  "decision": "No approval needed for this authorized daily website update. Zero roles qualified today, so no new pick is published; earlier picks remain in the archive with their original check dates. No applications or outreach were made.",
+  "jobs": []
+}
