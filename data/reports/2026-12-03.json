@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "requestedCount": 3,
+  "summary": "One role cleared every hard gate on December 3: Weflayr's Senior AI Engineer in Paris (Station F, on site with flexibility such as one remote day a week), paying €80,000 to €120,000+ plus equity. The engineer owns the AI stack of an early-stage AI gateway, covering model benchmarking and evaluation, prompt caching and the routing algorithm that picks a model for each call. The pay floor sits exactly on the €80,000-with-equity threshold, and the listing labels the range “Compensation” without saying gross, base or annual. No other new role passed: the official-board sweep found no new qualifying postings, and web searches surfaced roles already in earlier reports, roles without published pay, and ranges below the rule. This entry is a research lead, not a recommendation.",
+  "coverage": "Automated official-ATS sweep on December 3: 128 of 276 attempted Ashby, Lever and Greenhouse board aliases returned data, the same as December 2; many failed aliases are likely wrong board names, not evidence of no vacancies. Diffed against December 2, the matching roles added were internships, US, India or Americas roles, a manager-level solutions role and a data engineering role, none of them qualifying. Ashby roles published since November 30 were reviewed again. Eight web searches for Paris hybrid and France-remote senior, staff, lead and principal AI, LLM and machine learning roles found Weflayr's role. Other results were already covered in earlier reports (including Ooak Data, OpenAI DeployCo, Doctolib, Mirakl, Shift Technology, Believe, EverAI and Inato), had no employer-published pay (including Doctolib's newer Staff and Principal AI roles), had floors below the rule, were consultancy or recruiter posts that do not name the employer, or led to a listing that no longer exists (Capco's Lead AI Engineer). Coverage is bounded, not exhaustive.",
+  "criteria": [
+    "Paris hybrid with explicit attendance, or fully remote explicitly allowing France-based applicants.",
+    "Senior/staff hands-on AI-central engineering; an AI employer, coding assistant use or AI product UI alone does not establish the required assignment.",
+    "Employer-published annual gross cash-base lower bound strictly above €100,000, or at least €80,000 with explicit equity. Use the lower bound; equity is not cash; packages, OTE, unlabelled pay ranges and estimates do not pass.",
+    "No unchanged prior selections. Requisition identity takes precedence over refreshed titles, URLs or timestamps; historical qualification is not current-live verification."
+  ],
+  "uncertainty": [
+    "Sources checked December 3, 2026. Weflayr's listing shows no posting date, so none is recorded.",
+    "Weflayr's range is headed “Compensation” and does not say gross, base or annual. It is treated as annual cash pay because it is stated in thousands of euros with equity listed separately and no bonus or variable pay; the €80,000 floor meets the equity branch exactly, so a different reading would fail the pay rule. Equity amount and vesting are not published.",
+    "Weflayr's applications go by email, as stated on the listing; no application was made, so whether applications are being processed was not tested.",
+    "Weflayr's quality and cost figures and its first-deployment results are company claims; revenue, profitability and runway are not publicly verified.",
+    "Aggregator, investor-board and recruiter results were used for discovery only; salary figures shown only by aggregators were not accepted as employer-published pay. Roles without published pay are unverified on pay, not shown to pay below the threshold.",
+    "Unchanged roles from earlier reports were not re-verified as live today; their archived entries record the dates they were checked. Deduplication covered the accessible October 10 to December 2 reports and the supplied October 3/5 Escape history."
+  ],
+  "decision": "No approval needed for this authorized daily website update. One role qualified today and is published as a research lead; earlier picks remain in the archive with their original check dates. No applications or outreach were made.",
+  "jobs": [
+    {
+      "id": "weflayr-senior-ai-engineer",
+      "company": "Weflayr",
+      "title": "Senior AI Engineer",
+      "status": "qualified",
+      "listingUrl": "https://weflayr.com/careers/senior-ai-engineer/",
+      "applyUrl": "https://weflayr.com/careers/senior-ai-engineer/",
+      "checked": "2026-12-03",
+      "posted": null,
+      "location": "hybrid",
+      "locationQuote": "Official listing: “Paris · Station F” and “On site in Paris … We do offer some flexibility to suit everyone’s needs, e.g., working remotely one day a week, or a full week a couple of times a year.” The careers page adds that all jobs are on site and that only candidates based in Paris will get a reply.[1][2]",
+      "salary": {
+        "lower": 80000,
+        "upper": 120000,
+        "currency": "EUR",
+        "annualBase": true,
+        "equity": true,
+        "quote": "Official listing, under the heading “Compensation”: “80k€ to 120k€+ and equity depending on profile.” The page does not use the words gross, base or annual. It is read here as annual cash pay because the figures are in thousands of euros, equity is named separately and no bonus or variable pay is mentioned. No equity amount or vesting terms are published.[1]"
+      },
+      "reasons": [
+        "Pay passes the €80,000-plus-equity branch: the published floor is €80,000 and equity is offered alongside the cash range. Equity is not counted as cash, and the floor does not clear the strict €100,000 cash-only branch. The floor sits exactly on the threshold, so the wording caveat in the salary note matters.[1]",
+        "Location passes as Paris hybrid with an explicit attendance rule: on site at Station F, with flexibility such as one remote day a week.[1]",
+        "AI centrality passes: the engineer owns the company's AI stack, including the benchmarking and evaluation tooling, prompt caching and the model routing algorithm, and deploys that work to the codebase.[1]",
+        "Seniority passes: the listing asks for 5+ years in AI or backend work, including 2 years on a traditional ML or deep learning project and 1 year building AI agents in production, with both research and development skills.[1]",
+        "Application path: the listing's “Apply for this role” button opens an email application, the only method the careers page describes. No application was sent. The listing loaded on the check date.[1][2]",
+        "New for this site: no earlier report lists Weflayr. The employer page shows no posting date; an investor-run job board lists it as posted November 23, 2026, which is not used as the posting date."
+      ],
+      "gates": {
+        "open": "pass",
+        "location": "pass",
+        "ai": "pass",
+        "pay": "pass",
+        "product": "pass"
+      },
+      "product": "Weflayr sells an AI gateway: one OpenAI-compatible endpoint across model providers that benchmarks candidate models on a customer's own past calls and routes each new call to the model that did best on similar calls, within the customer's cost and quality rules.[5][4] The listing names the role's work: benchmarking and evaluation tooling, prompt caching, the routing algorithm, and new AI tooling it does not describe yet.[1] The company's November 10 research post says quality is judged against a reference model using evaluation criteria generated from each agent's instructions, tools and response formats, and claims +20 quality points at 71% lower cost than the reference in its best-quality mode. These are the company's own benchmark figures, not independent results.[4] The technical problem goes beyond generic AI marketing: per-request model choice from similarity to previously benchmarked calls, LLM-judged evaluation that must be reliable enough to move production traffic, and caching that does not lock a conversation onto a weak model.[4][5] Risks: the product was opened to a small group of beta testers, the team is very small, and the company's quality and cost claims are self-reported.[1][3]",
+      "financials": "Investment: Weflayr announced a $2.5 million pre-seed round on October 22, 2026, led by 13books Capital with Founders Future, Kima Ventures, Plug and Play, Station F Ventures and angel investors. Maddyness reported the same round and that the company is in Station F's F/AI program.[3][6] Size: the listing says the team is currently 3 people plus freelancers.[1] Financial condition: revenue, profitability and runway are not publicly verified. The company describes onboarding its first customers, and Maddyness repeats the company's claim of more than 55% lower usage costs in a first deployment; neither is an independent traction figure.[3][6] Recent activity: a November 10, 2026 routing research post and the October 22 funding announcement.[4][3]",
+      "evidence": [
+        {
+          "label": "[1] Official Weflayr listing: Senior AI Engineer (pay, location, duties, team size)",
+          "url": "https://weflayr.com/careers/senior-ai-engineer/",
+          "quote": "Compensation: 80k€ to 120k€+ and equity depending on profile. … working remotely one day a week … Improve our model routing algorithm … We are a small team (currently 3 people + freelancers) working hand in hand.",
+          "checked": "2026-12-03"
+        },
+        {
+          "label": "[2] Official Weflayr careers page",
+          "url": "https://weflayr.com/careers/",
+          "quote": "Join a small team in Paris building the AI gateway that routes every request to the right model.",
+          "checked": "2026-12-03"
+        },
+        {
+          "label": "[3] Weflayr funding announcement (October 22, 2026)",
+          "url": "https://weflayr.com/blog/weflayr-raises-2-5m/",
+          "quote": "Today, we're excited to announce that Weflayr has raised $2.5 million in pre-seed funding, led by 13books Capital",
+          "checked": "2026-12-03"
+        },
+        {
+          "label": "[4] Weflayr research post on adaptive routing (November 10, 2026)",
+          "url": "https://weflayr.com/blog/adaptive-routing/",
+          "quote": "It benchmarks candidate models on a use case's past requests, then routes each new request based on how each model performed on similar requests.",
+          "checked": "2026-12-03"
+        },
+        {
+          "label": "[5] Weflayr documentation home",
+          "url": "https://docs.weflayr.com/",
+          "quote": "At its core is adaptive routing: each candidate model is benchmarked on your own past calls, and each new call goes to the model that did best on similar ones.",
+          "checked": "2026-12-03"
+        },
+        {
+          "label": "[6] Maddyness coverage of the pre-seed round (October 22, 2026)",
+          "url": "https://www.maddyness.com/uk/2026/10/22/former-mangopay-ceo-launches-his-new-ai-startup/",
+          "quote": "Weflayr claims to have reduced AI usage costs by more than 55% while maintaining equivalent quality.",
+          "checked": "2026-12-03"
+        }
+      ]
+    }
+  ]
+}
