@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "requestedCount": 3,
+  "summary": "No role cleared every hard gate on December 4. The one new posting examined in depth is a near-miss: AODocs' Principal AI Engineer, posted November 25. It is fully remote with monthly visits to the Paris office, and the work is agentic RAG and document intelligence on a document-control platform. The employer publishes no salary or equity; only an aggregator shows a figure. The official-board sweep found no new qualifying postings, and web searches surfaced roles already covered in earlier reports, roles without employer-published pay, and ranges below the rule. Earlier picks, including December 3's Weflayr role, stay in the archive and are not repeated. This entry is a research lead, not a recommendation.",
+  "coverage": "Automated official-ATS sweep on December 4: 128 of 276 attempted Ashby, Lever and Greenhouse board aliases returned data, the same as December 3. Many failed aliases are likely wrong board names, not evidence of no vacancies. Compared with December 3, one matching role was added (a Paris product manager role in agentic safety, not an engineering role). Ten roles dropped out of the sweep, including Nabla's and Pennylane's senior machine learning roles. Fifteen web searches covered Paris hybrid and France-remote senior, staff, lead and principal AI, LLM, machine learning and AI security roles. Beyond AODocs, results were already covered in earlier reports (including Inato, Joko, Yield Studio, Doctolib, Mistral, Shift Technology and Theodo), had no employer-published pay (including Aircall's Staff AI Software Engineer, Kpler's and Veepee's Senior AI Engineers, and Mistral's newer Applied AI roles), had floors below the rule (including Artefact, Mendo, Trustpair, Idun and Mayday), or were recruiter or aggregator posts that do not name the employer or publish the employer's own pay. Coverage is bounded, not exhaustive.",
+  "criteria": [
+    "Paris hybrid with explicit attendance, or fully remote explicitly allowing France-based applicants.",
+    "Senior/staff hands-on AI-central engineering; an AI employer, coding assistant use or AI product UI alone does not establish the required assignment.",
+    "Employer-published annual gross cash-base lower bound strictly above €100,000, or at least €80,000 with explicit equity. Use the lower bound; equity is not cash; packages, OTE, unlabelled pay ranges and estimates do not pass.",
+    "No unchanged prior selections. Requisition identity takes precedence over refreshed titles, URLs or timestamps; historical qualification is not current-live verification."
+  ],
+  "uncertainty": [
+    "Sources checked December 4, 2026. AODocs' posting date comes from the structured data on the employer's page.",
+    "AODocs' pay is unknown: the employer page publishes none. An aggregator shows €120,000–€160,000, which is not accepted as employer-published pay. If the employer confirms a qualifying annual base, the role would need a fresh check.",
+    "AODocs' application section rendered without a visible form in the automated browser, so the application path was not confirmed. No application was made.",
+    "AODocs' headcount differs between the listing (130) and the careers page (250+). Funding, revenue, profitability and runway were not verified.",
+    "Aggregator, investor-board and recruiter results were used for discovery only. Salary figures shown only by aggregators were not accepted as employer-published pay. Roles without published pay are unverified on pay, not shown to pay below the threshold.",
+    "Unchanged roles from earlier reports were not re-verified as live today; their archived entries record the dates they were checked. Deduplication covered the accessible October 10 to December 3 reports and the supplied October 3/5 Escape history."
+  ],
+  "decision": "No approval needed for this authorized daily website update. No role qualified today; one new near-miss is published as a research lead, and earlier picks remain in the archive with their original check dates. No applications or outreach were made.",
+  "jobs": [
+    {
+      "id": "aodocs-principal-ai-engineer",
+      "company": "AODocs",
+      "title": "Principal AI Engineer",
+      "status": "near-miss",
+      "listingUrl": "https://www.aodocs.com/careers/principal-ai-engineer",
+      "applyUrl": "https://www.aodocs.com/careers/principal-ai-engineer",
+      "checked": "2026-12-04",
+      "posted": "2026-11-25",
+      "location": "remote",
+      "locationQuote": "Official listing: “Paris · Fully remote · Full time · R&D” and “Flexible remote work, with occasional visits to our Paris office, ideally once a month.” The page's structured data marks the job as telecommute with Paris as the applicant location.[1]",
+      "salary": {
+        "lower": null,
+        "upper": null,
+        "currency": null,
+        "annualBase": null,
+        "equity": null,
+        "quote": "The official listing publishes no salary, pay range or equity, and its structured data has no salary field. A third-party job board shows €120,000–€160,000 a year for this role, but that figure does not appear on any employer page that was checked, so it is not accepted as employer-published pay.[1][4]"
+      },
+      "reasons": [
+        "Pay gate unverified: the employer publishes no salary or equity. The only figure found comes from an aggregator and was not accepted. Pay is unknown, not shown to be below the threshold.[1][4]",
+        "Location passes: the role is fully remote, tied to the Paris office, with an explicit attendance expectation of occasional office visits, ideally once a month.[1]",
+        "AI centrality passes: the engineer defines the AI architecture and stays hands-on with critical implementations, technical reviews and proofs of concept. Listed work areas include agentic RAG, knowledge intelligence, intelligent document processing and hybrid semantic and full-text search.[1]",
+        "Seniority passes on the title and the listing's request for 12+ years of software engineering, including large-scale SaaS platforms and production AI/ML systems. It also asks for strong Java and Python, GCP architecture experience and fluent English and French.[1]",
+        "Application path: the listing ends with an “Apply for this role” section, but its form container rendered empty in the automated browser on the check date, so a working application form was not confirmed. No application was made.[1]",
+        "New for this site: no earlier report lists this AODocs role. The employer's structured data gives a November 25, 2026 posting date.[1]"
+      ],
+      "gates": {
+        "open": "pass",
+        "location": "pass",
+        "ai": "pass",
+        "pay": "unknown",
+        "product": "pass"
+      },
+      "product": "AODocs sells a document management and document-control SaaS platform. The company positions it as the governed layer that AI agents should read from and write to: version control, approvals, metadata, permissions and retention applied to the documents agents use.[2][3] The listing says the company is moving from a document management system to an “intelligent knowledge platform”. It names recent work as agentic RAG with a multi-agent architecture and an intelligent document processing pipeline (OCR, metadata extraction and automated document splitting).[1] The role's documented work covers multi-hop retrieval and re-ranking over large document corpora, detecting inconsistencies across documents, document classification and entity extraction at scale, and hybrid vector and full-text search.[1] What is distinctive beyond generic AI marketing is retrieval grounded in version and approval state, so an answer can be traced to the current approved document. The specific project the hire would lead first is not identified. Risks: the stack is mainly Java on Google Cloud Platform with a planned move to a cloud-agnostic platform in 2027, and the principal remit mixes architecture leadership and mentoring with hands-on work.[1]",
+      "financials": "Investment: no funding round was checked for this report; funding is not publicly verified here. Size: the listing says “Our team of 130”, while the careers page says 250+ people, so current headcount is unclear.[1][2] Financial condition: revenue, profitability and runway are not publicly verified. Recent activity: the role was posted November 25, 2026, according to the employer's structured data.[1]",
+      "evidence": [
+        {
+          "label": "[1] Official AODocs listing: Principal AI Engineer (location, duties, requirements, posting date)",
+          "url": "https://www.aodocs.com/careers/principal-ai-engineer",
+          "quote": "Flexible remote work, with occasional visits to our Paris office, ideally once a month. … Agentic RAG: Advanced retrieval pipelines, query planning, re-ranking and multi-hop reasoning across large document corpora. … Our team of 130 is composed of highly motivated and competent people. Structured data: datePosted 2026-11-25, jobLocationType TELECOMMUTE, no salary field.",
+          "checked": "2026-12-04"
+        },
+        {
+          "label": "[2] Official AODocs careers page",
+          "url": "https://www.aodocs.com/careers",
+          "quote": "AODocs holds the documents that keep aircraft certified, plants running and audits clean. The page lists the team as 250+ people and the Principal AI Engineer as its open R&D role.",
+          "checked": "2026-12-04"
+        },
+        {
+          "label": "[3] Official AODocs AI architecture page",
+          "url": "https://www.aodocs.com/platform/ai-architecture",
+          "quote": "The governed document foundation that makes every AI agent reliable, traceable, and ready to scale.",
+          "checked": "2026-12-04"
+        },
+        {
+          "label": "[4] Third-party job board listing (discovery only; pay not employer-published)",
+          "url": "https://www.jobleads.com/fr/job/principal-ai-engineer--paris--edadca985f8b62a8e7682ea45e9d5fa56",
+          "quote": "Aggregator page showing EUR 120 000 - 160 000 for AODocs' Principal AI Engineer; the figure is absent from the employer's own listing.",
+          "checked": "2026-12-04"
+        }
+      ]
+    }
+  ]
+}
