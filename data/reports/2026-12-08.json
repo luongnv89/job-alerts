@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "requestedCount": 3,
+  "summary": "No role cleared every hard gate on December 8. The one new posting examined in depth is a near-miss: Pennylane's Senior AI Engineer, published December 4. It is fully remote and open to France-based applicants, and the work is production agent engineering for accounting software: agent harness, tool calling, MCP tools, guardrails and evaluation. The listing offers company shares but publishes no salary, so the pay rule cannot be confirmed. The official-board sweep found no new qualifying postings, and web searches surfaced roles already covered in earlier reports, roles without employer-published pay, ranges below the rule, and freelance or recruiter posts. Earlier picks stay in the archive and are not repeated. No reports were published for December 5 to 7. This entry is a research lead, not a recommendation.",
+  "coverage": "Automated official-ATS sweep on December 8: 128 of 276 attempted Ashby, Lever and Greenhouse board aliases returned data, the same as December 4. Many failed aliases are likely wrong board names, not evidence of no vacancies. Compared with December 4, the main sweep added five matching roles and dropped eleven. The additions were Pennylane's Senior AI Engineer, a Mistral applied-scientist post-training role with no published pay or attendance policy, and three internship, product or marketing roles outside the criteria. Other new board postings were below the pay rule (Vibe's Staff / Senior Data Scientist, €74,000 floor) or were not AI-central engineering roles. Qonto's Senior AI Engineer reappeared with a December 7 date under the same requisition reported November 28; it still publishes no pay or attendance policy and is not repeated. Four job-discovery web searches covered Paris hybrid and France-remote senior, staff and lead AI, LLM and AI-security roles. Results were already covered in earlier reports (including Doctolib, Mistral, Everai, and an anonymous recruiter post resembling Weflayr's earlier role), had no employer-published pay, had floors below the rule (including iAdvize, Silae, Artefact, Saegus and Mendo), were freelance day-rate missions (Lenstra), or were recruiter posts that do not name the employer. Everai's France-remote Security Lead was no longer on its official board. Coverage is bounded, not exhaustive.",
+  "criteria": [
+    "Paris hybrid with explicit attendance, or fully remote explicitly allowing France-based applicants.",
+    "Senior/staff hands-on AI-central engineering; an AI employer, coding assistant use or AI product UI alone does not establish the required assignment.",
+    "Employer-published annual gross cash-base lower bound strictly above €100,000, or at least €80,000 with explicit equity. Use the lower bound; equity is not cash; packages, OTE, unlabelled pay ranges and estimates do not pass.",
+    "No unchanged prior selections. Requisition identity takes precedence over refreshed titles, URLs or timestamps; historical qualification is not current-live verification."
+  ],
+  "uncertainty": [
+    "Sources checked December 8, 2026. Pennylane's publication date comes from the official Ashby job data.",
+    "Pennylane's pay is unknown: the listing offers company shares and “a competitive compensation package” but no figure. If the employer confirms an annual base of at least €80,000, the role would need a fresh check.",
+    "Pennylane's specific team (infrastructure, agent behaviour or Studio Assistant) is decided after hiring, so the exact project is unknown. The €400 million total raised and the employee and customer counts are the employer's own figures; the January 2026 round is from press coverage. Revenue, profitability and runway were not verified.",
+    "Aggregator, investor-board and recruiter results were used for discovery only. Salary figures shown only by aggregators were not accepted as employer-published pay. Roles without published pay are unverified on pay, not shown to pay below the threshold.",
+    "No reports were published for December 5 to 7, so postings that opened and closed in that gap could be missed. Unchanged roles from earlier reports were not re-verified as live today; their archived entries record the dates they were checked. Deduplication covered the accessible October 10 to December 4 reports and the supplied October 3/5 Escape history."
+  ],
+  "decision": "No approval needed for this authorized daily website update. No role qualified today; one new near-miss is published as a research lead, and earlier picks remain in the archive with their original check dates. No applications or outreach were made.",
+  "jobs": [
+    {
+      "id": "pennylane-senior-ai-engineer",
+      "company": "Pennylane",
+      "title": "Senior AI Engineer",
+      "status": "near-miss",
+      "listingUrl": "https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c",
+      "applyUrl": "https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c/application",
+      "checked": "2026-12-08",
+      "posted": "2026-12-04",
+      "location": "remote",
+      "locationQuote": "Official listing: “All France (remote); Germany (remote); Italy; Portugal (remote); Spain; Spain (remote)”, location type Remote. It adds that you can “work remotely from your country of residence, as long as it is in Europe and within a maximum time difference of two hours from the CET time zone”, and that people based in France get a French contract.[1]",
+      "salary": {
+        "lower": null,
+        "upper": null,
+        "currency": null,
+        "annualBase": null,
+        "equity": true,
+        "quote": "The official listing and Ashby job data publish no salary range. The listing promises “a competitive compensation package” and says “You'll get company shares”, so equity is explicit but the cash base is unknown.[1]"
+      },
+      "reasons": [
+        "Pay gate unverified: no employer-published salary or range. Equity is explicit (company shares), but without a published annual base of at least €80,000 the rule cannot pass. Pay is unknown, not shown to be below the threshold.[1]",
+        "Location passes: the listing's locations include “All France (remote)”, and it says people based in France get a French contract.[1]",
+        "AI centrality passes: the engineer builds and hardens agentic loops in production (tool calling, error recovery, checkpointing). The role also covers context and memory engineering, MCP tools exposed to agents, guardrails against prompt injection, and evaluation with golden datasets and LLM-as-judge.[1]",
+        "Seniority passes on the title and the listing's request for 5–8 years of experience, strong Python, and hands-on production LLM and agentic systems. French is stated as not mandatory.[1]",
+        "Application path: the listing's Application tab opened a form with resume and email fields on the check date. No application was made.[1]",
+        "New for this site: no earlier report lists this requisition. Pennylane's earlier Senior Machine Learning Engineer role (reported October 18) is a different requisition. The official job data gives a December 4, 2026 publication date.[1]"
+      ],
+      "gates": {
+        "open": "pass",
+        "location": "pass",
+        "ai": "pass",
+        "pay": "unknown",
+        "product": "pass"
+      },
+      "product": "Pennylane sells accounting and financial-management software for small businesses and their accounting firms.[1] Its AI product page describes three layers. Copilot suggests and the user validates. Autopilot runs activated workflows end to end, such as bookkeeping, bank reconciliation and VAT preparation, while users supervise exceptions. Studio is for building custom agents and workflows. A Pennylane MCP server gives external assistants read-only access to the data a user is allowed to see.[2] The listing says the AI teams (25+ people) are split into AI Capabilities & Infrastructure (agent harness, sandboxing, model gateway, tool registry and MCP, guardrails, LLM FinOps), Agent Behaviour (steering, evaluation, later fine-tuning) and Studio Assistant (the orchestrator agent for accountants and SMEs). The team the hire joins depends on profile and needs, so the specific assignment is unknown.[1] What is distinctive beyond generic AI marketing: agents act on regulated accounting data, so the hard problems are permissions, audit trails, isolated execution, token and latency budgets, and evaluation on real bookkeeping workflows rather than chat demos.[1][2] Risks: the team assignment is open, the stack includes Kubernetes and AWS with Ruby as a nice-to-have, and Studio is described as an upcoming capability.[1][2]",
+      "financials": "Investment: Le Figaro (AFP) reported on January 20, 2026 that Pennylane raised €175 million at a valuation above €3.5 billion; the listing says the company has raised €400 million in total, including from Sequoia.[1][3] Size: the listing says the company grew to 1,000 employees and reaches more than 1,000,000 SMEs and over 6,000 accounting firms in France; these are the employer's own figures.[1] Financial condition: revenue, profitability and runway are not publicly verified here. Recent activity: this role was published December 4, 2026, according to the official job data.[1]",
+      "evidence": [
+        {
+          "label": "[1] Official Pennylane listing: Senior AI Engineer (location, duties, requirements, perks, company figures)",
+          "url": "https://jobs.ashbyhq.com/pennylane/e890b119-1c67-46da-b916-88dbb1603b9c",
+          "quote": "All France (remote); Germany (remote); Italy; Portugal (remote); Spain; Spain (remote) … You will build and harden agentic loops in production … Have 5–8 years of experience and are very strong in Python … You'll get company shares to enjoy a piece of the success story you're building with us. No salary range is published.",
+          "checked": "2026-12-08"
+        },
+        {
+          "label": "[2] Official Pennylane AI product page (Copilot, Autopilot, Studio, MCP)",
+          "url": "https://www.pennylane.com/fr/intelligence-artificielle",
+          "quote": "Autopilot prend en charge de bout en bout les flux de travail que vous avez activés. … Le MCP Pennylane lui permet d’accéder en lecture seule aux données financières que vous êtes autorisé à consulter.",
+          "checked": "2026-12-08"
+        },
+        {
+          "label": "[3] Le Figaro with AFP, January 20, 2026: funding round",
+          "url": "https://www.lefigaro.fr/flash-eco/l-editeur-de-logiciels-de-comptabilite-pennylane-leve-175-millions-d-euros-20260120",
+          "quote": "Pennylane a levé 175 millions d’euros et est désormais valorisée à plus de 3,5 milliards d’euros. … Pennylane revendique aujourd'hui 6000 cabinets comptables utilisateurs de sa solution",
+          "checked": "2026-12-08"
+        }
+      ]
+    }
+  ]
+}
